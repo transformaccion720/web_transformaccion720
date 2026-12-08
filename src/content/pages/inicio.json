@@ -48,29 +48,29 @@
       "value": {
         "kicker": "Nuestra Propuesta de Valor",
         "title": "¿Por qué elegir TransformAcción720?",
-        "text": "La velocidad sin dirección es solo ruido; recorre nuestra ruta de intervención, diseñado para convertir desafíos operativos en ventaja competitiva.",
+        "text": "La velocidad sin dirección es solo ruido; recorre nuestra ruta de intervención, diseñada para convertir desafíos operativos en ventaja competitiva.",
         "stepLabel": "PASO",
         "steps": [
           {
-            "title": "Diagnóstico con Datos",
+            "title": "Diagnóstico con datos",
             "desc": "Identificamos fugas de tiempo, cuellos de botella y oportunidades de rentabilidad en días, no meses.",
             "icon": "clipboardCheck",
             "tone": "blue"
           },
           {
-            "title": "Diseño a Medida",
+            "title": "Diseño a medida",
             "desc": "Nada de recetas genéricas: alineamos procesos, cultura y herramientas digitales a la realidad de tu negocio.",
             "icon": "sliders",
             "tone": "teal"
           },
           {
-            "title": "Ejecución Acompañada",
+            "title": "Ejecución acompañada",
             "desc": "Trabajamos codo a codo con tu equipo directivo y operativo hasta que el cambio quede instalado.",
             "icon": "zap",
             "tone": "orange"
           },
           {
-            "title": "Impacto Medible",
+            "title": "Impacto medible",
             "desc": "Cada iniciativa se gobierna con KPIs de eficiencia, ahorro en costos, margen y adopción real.",
             "icon": "chart",
             "tone": "emerald"
