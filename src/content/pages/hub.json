@@ -26,15 +26,14 @@
             "label": "Ecosistema TA720",
             "key": "ecosistema"
           }
-        ],
-        "anchor": ""
+        ]
       }
     },
     {
       "discriminant": "resourceGrid",
       "value": {
         "kicker": "Laboratorio Digital",
-        "title": "Kits y Plantillas Descargables",
+        "title": "Kits y plantillas descargables",
         "allLabel": "Todos",
         "filters": [
           {
@@ -59,8 +58,7 @@
             "tone": "orange",
             "title": "Matriz de Fugas de Tiempo Operativo",
             "desc": "Identifica tareas manuales repetitivas y prioriza qué automatizar primero.",
-            "buttonText": "Descargar Gratis ↓",
-            "file": null
+            "buttonText": "Descargar Gratis ↓"
           },
           {
             "category": "agilidad",
@@ -70,8 +68,7 @@
             "tone": "teal",
             "title": "Playbook Trimestral de OKRs TA720",
             "desc": "Estructura lista para alinear metas gerenciales y seguimiento semanal.",
-            "buttonText": "Descargar Gratis ↓",
-            "file": null
+            "buttonText": "Descargar Gratis ↓"
           },
           {
             "category": "ia",
@@ -81,8 +78,7 @@
             "tone": "blue",
             "title": "50 Prompts Ejecutivos para Directores",
             "desc": "Casos listos para análisis comercial, actas directivas y mejora de procesos.",
-            "buttonText": "Descargar Gratis ↓",
-            "file": null
+            "buttonText": "Descargar Gratis ↓"
           }
         ],
         "modal": {
@@ -94,7 +90,6 @@
           "submitText": "DESCARGAR AHORA ↓",
           "successToast": "Descarga habilitada: \"{recurso}\"."
         },
-        "anchor": "",
         "panel": "herramientas"
       }
     },
@@ -111,7 +106,6 @@
             "key": "certiprof"
           }
         ],
-        "anchor": "",
         "panel": "certificaciones"
       }
     },
@@ -123,7 +117,7 @@
         "title": "Programas y Certificaciones Ejecutivas",
         "items": [
           {
-            "image": "@/assets/images/pages/hub/sections/2/value/items/0/image.jpg",
+            "image": "@/assets/images/pages/hub/sections/3/value/items/0/image.jpg",
             "imageAlt": "Certificación Líder Transformador",
             "meta": "6 Semanas - En Vivo",
             "tone": "orange",
@@ -136,7 +130,7 @@
             }
           },
           {
-            "image": "@/assets/images/pages/hub/sections/2/value/items/1/image.jpg",
+            "image": "@/assets/images/pages/hub/sections/3/value/items/1/image.jpg",
             "imageAlt": "Certificación IA",
             "meta": "4 Semanas - Práctico",
             "tone": "blue",
@@ -149,7 +143,7 @@
             }
           },
           {
-            "image": "@/assets/images/pages/hub/sections/2/value/items/2/image.jpg",
+            "image": "@/assets/images/pages/hub/sections/3/value/items/2/image.jpg",
             "imageAlt": "Liderazgo Ágil",
             "meta": "5 Semanas - Híbrido",
             "tone": "teal",
@@ -162,7 +156,6 @@
             }
           }
         ],
-        "anchor": "",
         "panel": "certificaciones programas"
       }
     },
@@ -180,71 +173,61 @@
             "code": "SFPC",
             "name": "Scrum Foundation Professional Certificate",
             "category": "Agilidad",
-            "meta": "Fundamentos - Examen online",
-            "image": null
+            "meta": "Fundamentos - Examen online"
           },
           {
             "code": "SMPC",
             "name": "Scrum Master Professional Certificate",
             "category": "Agilidad",
-            "meta": "Profesional - Examen online",
-            "image": null
+            "meta": "Profesional - Examen online"
           },
           {
             "code": "KIKF",
             "name": "Kanban Foundation",
             "category": "Agilidad",
-            "meta": "Fundamentos - Examen online",
-            "image": null
+            "meta": "Fundamentos - Examen online"
           },
           {
             "code": "LSSWB",
             "name": "Lean Six Sigma White Belt",
             "category": "Lean y procesos",
-            "meta": "Fundamentos - Examen online",
-            "image": null
+            "meta": "Fundamentos - Examen online"
           },
           {
             "code": "LSSYB",
             "name": "Lean Six Sigma Yellow Belt",
             "category": "Lean y procesos",
-            "meta": "Profesional - Examen online",
-            "image": null
+            "meta": "Profesional - Examen online"
           },
           {
             "code": "DTPC",
             "name": "Design Thinking Professional Certificate",
             "category": "Innovación",
-            "meta": "Profesional - Examen online",
-            "image": null
+            "meta": "Profesional - Examen online"
           },
           {
             "code": "OKRPC",
             "name": "OKR Professional Certificate",
             "category": "Innovación",
-            "meta": "Profesional - Examen online",
-            "image": null
+            "meta": "Profesional - Examen online"
           },
           {
             "code": "CAIEC",
             "name": "Artificial Intelligence Expert Certificate",
             "category": "IA y datos",
-            "meta": "Experto - Examen online",
-            "image": null
+            "meta": "Experto - Examen online"
           },
           {
             "code": "BDPC",
             "name": "Big Data Professional Certificate",
             "category": "IA y datos",
-            "meta": "Profesional - Examen online",
-            "image": null
+            "meta": "Profesional - Examen online"
           },
           {
             "code": "RWPC",
             "name": "Remote Work Professional Certificate",
             "category": "Liderazgo",
-            "meta": "Profesional - Examen online",
-            "image": null
+            "meta": "Profesional - Examen online"
           }
         ],
         "button": {
@@ -252,7 +235,6 @@
           "action": "whatsapp",
           "value": "Hola TransformAcción720, quisiera información sobre las certificaciones Certiprof."
         },
-        "anchor": "",
         "panel": "certificaciones certiprof"
       }
     },
@@ -263,18 +245,16 @@
         "title": "Aula Virtual para Empresas y Alumnos",
         "text": "Accede a grabaciones HD, evaluaciones de avance, certificados descargables y rutas de aprendizaje personalizadas para tu organización.",
         "buttonText": "INGRESAR AL CAMPUS ➡️",
-        "buttonHref": "",
         "notice": "Acceso LMS habilitado para alumnos y clientes corporativos activos.",
-        "image": "@/assets/images/pages/hub/sections/3/value/image.jpg",
+        "image": "@/assets/images/pages/hub/sections/5/value/image.jpg",
         "imageAlt": "Campus LMS",
-        "anchor": "",
         "panel": "campus"
       }
     },
     {
       "discriminant": "ecosystem",
       "value": {
-        "image": "@/assets/images/pages/hub/sections/4/value/image.jpg",
+        "image": "@/assets/images/pages/hub/sections/6/value/image.jpg",
         "imageAlt": "Comunidad Ecosistema TA720",
         "badge": "Comunidad Privada",
         "title": "Ecosistema TA720 para Empresarios",
@@ -308,6 +288,7 @@
         "cardLogo": "720",
         "cardTitle": "Ecosistema TA720",
         "cardSubtitle": "Comunidad de Empresarios",
+        "cardHook": "Todo lo que necesitas para hacer crecer tu negocio, en una sola membresía.",
         "stats": [
           {
             "value": "1 sesión",
@@ -332,9 +313,7 @@
         ],
         "buttonText": "ÚNETE AL GRUPO ➡️",
         "buttonHref": "https://wa.me/51963477301?text=Hola%20TransformAcci%C3%B3n720%2C%20quiero%20unirme%20al%20Ecosistema%20TA720.",
-        "anchor": "",
-        "panel": "ecosistema",
-        "cardHook": "Todo lo que necesitas para hacer crecer tu negocio, en una sola membresía."
+        "panel": "ecosistema"
       }
     }
   ]
