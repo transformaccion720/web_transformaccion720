@@ -7,11 +7,11 @@
       "discriminant": "pageHero",
       "value": {
         "kicker": "Sobre TransformAcción720",
-        "title": "Propósito, Método y Resultados",
+        "title": "Propósito, método y resultados",
         "text": "Un Laboratorio de Transformación Empresarial con una mirada 360° interna y 360° externa: conoce a quienes lo lideran, nuestra metodología y los casos que la respaldan.",
         "tabs": [
           {
-            "label": "Quiénes Somos",
+            "label": "Quiénes somos",
             "key": "quienes-somos"
           },
           {
@@ -19,7 +19,7 @@
             "key": "metodologia"
           },
           {
-            "label": "Casos de Éxito",
+            "label": "Casos de éxito",
             "key": "casos"
           }
         ]
