@@ -1,16 +1,19 @@
 ---
-title: "Qué procesos ordenar primero en una empresa en crecimiento"
-excerpt: "Ventas, atención, cobranza y entrega del servicio. Por qué empezar por los procesos que tocan al cliente y a la caja da resultados visibles más rápido."
+title: Qué procesos ordenar primero en una empresa en crecimiento
+excerpt: >-
+  Ventas, atención, cobranza y entrega del servicio. Por qué empezar por los
+  procesos que tocan al cliente y a la caja da resultados visibles más rápido.
 category: procesos
-author: "Valeria Salazar"
+author: Kiara Zavala
 publishedAt: 2026-11-05
 featured: false
-readLabel: ""
-cover: '@/assets/images/blog/que-procesos-ordenar-primero-en-una-empresa-en-crecimiento/cover.jpg'
-coverAlt: "Equipo mapeando procesos en una pizarra"
+cover: >-
+  @/assets/images/blog/que-procesos-ordenar-primero-en-una-empresa-en-crecimiento/cover.jpg
+coverAlt: Equipo mapeando procesos en una pizarra
+keyTakeaways: []
 tags:
-  - "Procesos"
-  - "Eficiencia"
+  - Procesos
+  - Eficiencia
 draft: false
 ---
 Cuando una empresa decide ordenarse, la tentación es documentar todo. Es un error común: el esfuerzo se diluye y el equipo pierde motivación antes de ver resultados. La clave está en **elegir bien por dónde empezar**.
