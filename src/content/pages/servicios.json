@@ -465,19 +465,19 @@
             "category": "sistema",
             "categoryLabel": "Sistemas & Apps",
             "tone": "orange",
-            "image": "@/assets/images/pages/servicios/sections/7/value/projects/1/image.jpg",
+            "image": "@/assets/images/pages/servicios/sections/7/value/projects/1/image.png",
             "imageAlt": "Sistema Operativo",
-            "title": "LogiTrack Operaciones",
-            "summary": "Sistema web de despacho y trazabilidad en tiempo real.",
-            "modalCategory": "Sistemas & Apps - Logística",
-            "desc": "Plataforma web a medida para reemplazar hojas de cálculo dispersas y controlar despachos, rutas y entregas de última milla en tiempo real.",
-            "solution": "Sistema web responsivo con roles para supervisores y transportistas, carga de evidencias fotográficas y alertas automáticas de demora.",
-            "result": "99.2% de trazabilidad diaria y ahorro de 18 horas semanales en consolidación manual de reportes.",
+            "title": "Junaki Zen | Ecosistema de gestión comercial",
+            "summary": "CRM",
+            "modalCategory": "Sistemas & Apps - Bienestar",
+            "desc": "Desarrollo de una solución digital a medida para centralizar, estructurar y potenciar la gestión comercial del negocio, integrando datos, procesos y tecnología bajo un modelo de gestión orientado al crecimiento y la toma de decisiones estratégicas.",
+            "solution": "CRM personalizado con segmentación B2B y B2C, gestión de pipelines comerciales, seguimiento de prospectos, objetivos semanales, herramientas de prospección y dashboards ejecutivos con indicadores en tiempo real.",
+            "result": "Centralización de la inteligencia comercial, mayor trazabilidad de las oportunidades de negocio, priorización estratégica de prospectos y visibilidad del potencial económico del pipeline, sentando las bases para una gestión comercial eficiente, medible y escalable.",
             "tags": [
-              "Sistema Web",
-              "Base de Datos Cloud",
-              "Roles & Permisos",
-              "Trazabilidad"
+              "CRM a medida",
+              "BI",
+              "Gestión comercial ágil",
+              "Data Analytics"
             ]
           },
           {
