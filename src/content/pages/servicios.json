@@ -316,7 +316,7 @@
           "action": "video",
           "value": "https://www.youtube.com/watch?v=ysz5S6PUM-U"
         },
-        "image": "@/assets/images/pages/servicios/sections/5/value/image.jpg",
+        "image": "@/assets/images/pages/servicios/sections/5/value/image.png",
         "imageAlt": "Soluciones Digitales",
         "videoUrl": "https://www.youtube.com/watch?v=ysz5S6PUM-U",
         "videoTitle": "Servicio: Soluciones Digitales",
