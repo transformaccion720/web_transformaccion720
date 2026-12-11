@@ -445,19 +445,20 @@
             "category": "web",
             "categoryLabel": "Web Corporativa",
             "tone": "blue",
-            "image": "@/assets/images/pages/servicios/sections/7/value/projects/0/image.jpg",
+            "image": "@/assets/images/pages/servicios/sections/7/value/projects/0/image.png",
             "imageAlt": "Web Corporativa",
-            "title": "Grupo Inmobiliario Andino",
+            "title": "CRISVER | Ecosistema de descanso",
             "summary": "Portal interactivo + cotizador online (+62% leads).",
             "modalCategory": "Web Corporativa - Sector Inmobiliario",
-            "desc": "Rediseño integral de su ecosistema digital para posicionar proyectos residenciales y capturar prospectos calificados desde dispositivos móviles.",
-            "solution": "Web corporativa estilo Apple con cotizador interactivo por cuota inicial, tour visual de proyectos e integración directa con WhatsApp Business y CRM.",
-            "result": "+62% en leads calificados durante el primer trimestre y reducción del 40% en el tiempo de respuesta comercial.",
+            "desc": "Diseño y desarrollo de una experiencia digital que transmite calma, bienestar y exclusividad, alineada con el posicionamiento premium de la marca y orientada a potenciar sus oportunidades comerciales.",
+            "solution": "Diseño web sensorial y responsive, con una identidad visual premium, contenido audiovisual inmersivo, catálogo de productos e integración directa con WhatsApp para facilitar el contacto comercial.",
+            "result": "Presencia digital alineada con el posicionamiento premium de la marca, orientada a elevar el valor percibido de sus productos, generar confianza, diferenciarse de la competencia y facilitar la decisión de compra.",
             "tags": [
               "UX/UI Premium",
-              "Cotizador Web",
-              "Integración CRM",
-              "SEO Local"
+              "Catálogo digital",
+              "Conversión comercial",
+              "Experiencia sensorial",
+              "Diseño responsive"
             ]
           },
           {
@@ -515,6 +516,24 @@
               "Culqi / Niubiz",
               "Pedidos Recurrentes",
               "Catálogo"
+            ]
+          },
+          {
+            "category": "web",
+            "categoryLabel": "web corporativa",
+            "tone": "blue",
+            "image": "@/assets/images/pages/servicios/sections/7/value/projects/4/image.png",
+            "imageAlt": "Web corporativa",
+            "title": "Junaki Zen | Bienestar integral",
+            "modalCategory": "Web corporativa - sector bienestar",
+            "desc": "Desarrollo de un ecosistema digital alineado con la estrategia de crecimiento del negocio, integrando sus propuestas de valor B2B y B2C en una experiencia que conecta el posicionamiento de marca con sus objetivos comerciales.",
+            "solution": "Arquitectura web segmentada por perfiles de cliente, diseño UX/UI con enfoque emocional, recorridos de usuario orientados a la conversión e integración estratégica del portafolio de servicios, productos y metodología propia.",
+            "result": "Consolidación de un canal digital orientado a la captación comercial, la diferenciación competitiva y el posicionamiento de marca, con una estructura que facilita la expansión de sus líneas de negocio y su escalabilidad comercial.",
+            "tags": [
+              "Estrategia digital",
+              "UX/UI estratégico",
+              "Customer journey",
+              "Diseño responsive"
             ]
           }
         ],
