@@ -484,19 +484,19 @@
             "category": "bi",
             "categoryLabel": "BI & Automatización",
             "tone": "teal",
-            "image": "@/assets/images/pages/servicios/sections/7/value/projects/2/image.jpg",
+            "image": "@/assets/images/pages/servicios/sections/7/value/projects/2/image.png",
             "imageAlt": "BI Ejecutivo",
-            "title": "Suite Gerencial Financiera",
-            "summary": "Control de flujo de caja y alertas automáticas con IA.",
-            "modalCategory": "BI & Automatización - Finanzas",
-            "desc": "Centralización de información contable, ventas y cobranzas para ofrecer visibilidad ejecutiva diaria al directorio.",
-            "solution": "Tableros interactivos en Power BI conectados a fuentes ERP y flujos de alertas automatizadas con IA ante desvíos de liquidez.",
-            "result": "Cierres gerenciales 4x más rápidos y recuperación anticipada de cartera vencida.",
+            "title": "Dashboard de Proyectos y Comunicaciones",
+            "summary": "Analítica y visualización de gestión",
+            "modalCategory": "BI & Automatización - Sector minero",
+            "desc": "Desarrollo de una solución de analítica visual diseñada para centralizar la gestión del área, consolidar información crítica y facilitar el seguimiento de resultados en tiempo real, en un entorno donde convergen múltiples líneas de trabajo, requerimientos y prioridades operativas.",
+            "solution": "Dashboard ejecutivo con visualización consolidada de proyectos, comunicaciones y requerimientos del área, incorporando filtros dinámicos, indicadores de estado, distribución por frentes de trabajo, trazabilidad de avances y reportes orientados a la toma de decisiones.",
+            "result": "Fortalecimiento de la capacidad de monitoreo y control del área, permitiendo acceso ágil a información clave, mayor visibilidad sobre el estado de los proyectos, mejor priorización de requerimientos y una gestión más oportuna frente a la complejidad operativa del negocio.",
             "tags": [
               "Power BI",
               "Automatización IA",
-              "KPIs Financieros",
-              "Alertas"
+              "Dashboard ejecutivo",
+              "Control operativo"
             ]
           },
           {
