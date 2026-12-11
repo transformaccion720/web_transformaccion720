@@ -1,16 +1,19 @@
 ---
-title: "Delegar sin perder el control: guía práctica para dueños"
-excerpt: "Cómo delegar resultados y no tareas sueltas, con criterios claros y un seguimiento semanal que te devuelve tiempo sin perder visibilidad."
+title: 'Delegar sin perder el control: guía práctica para dueños'
+excerpt: >-
+  Cómo delegar resultados y no tareas sueltas, con criterios claros y un
+  seguimiento semanal que te devuelve tiempo sin perder visibilidad.
 category: liderazgo-y-equipos
-author: "Claudia Morales"
-publishedAt: 2026-10-28
+author: Equipo TA720
+publishedAt: 2026-12-06
 featured: false
-readLabel: ""
-cover: '@/assets/images/blog/delegar-sin-perder-el-control-guia-practica-para-duenos/cover.jpg'
-coverAlt: "Líder conversando con su equipo"
+cover: >-
+  @/assets/images/blog/delegar-sin-perder-el-control-guia-practica-para-duenos/cover.jpg
+coverAlt: Líder conversando con su equipo
+keyTakeaways: []
 tags:
-  - "Liderazgo"
-  - "Delegación"
+  - Liderazgo
+  - Delegación
 draft: false
 ---
 Delegar es una de las decisiones más difíciles para un dueño de negocio. No por falta de equipo, sino por miedo a que las cosas no salgan igual. El resultado es conocido: haces todo tú, el equipo no crece y el negocio se estanca a la altura de tu agenda.
