@@ -449,7 +449,7 @@
             "imageAlt": "Web Corporativa",
             "title": "CRISVER | Ecosistema de descanso",
             "summary": "Portal interactivo + cotizador online (+62% leads).",
-            "modalCategory": "Web Corporativa - Sector Inmobiliario",
+            "modalCategory": "Web Corporativa - Sector Bienestar",
             "desc": "Diseño y desarrollo de una experiencia digital que transmite calma, bienestar y exclusividad, alineada con el posicionamiento premium de la marca y orientada a potenciar sus oportunidades comerciales.",
             "solution": "Diseño web sensorial y responsive, con una identidad visual premium, contenido audiovisual inmersivo, catálogo de productos e integración directa con WhatsApp para facilitar el contacto comercial.",
             "result": "Presencia digital alineada con el posicionamiento premium de la marca, orientada a elevar el valor percibido de sus productos, generar confianza, diferenciarse de la competencia y facilitar la decisión de compra.",
@@ -462,10 +462,28 @@
             ]
           },
           {
+            "category": "web",
+            "categoryLabel": "web corporativa",
+            "tone": "blue",
+            "image": "@/assets/images/pages/servicios/sections/7/value/projects/1/image.png",
+            "imageAlt": "Web corporativa",
+            "title": "Junaki Zen | Bienestar integral",
+            "modalCategory": "Web corporativa - sector bienestar",
+            "desc": "Desarrollo de un ecosistema digital alineado con la estrategia de crecimiento del negocio, integrando sus propuestas de valor B2B y B2C en una experiencia que conecta el posicionamiento de marca con sus objetivos comerciales.",
+            "solution": "Arquitectura web segmentada por perfiles de cliente, diseño UX/UI con enfoque emocional, recorridos de usuario orientados a la conversión e integración estratégica del portafolio de servicios, productos y metodología propia.",
+            "result": "Consolidación de un canal digital orientado a la captación comercial, la diferenciación competitiva y el posicionamiento de marca, con una estructura que facilita la expansión de sus líneas de negocio y su escalabilidad comercial.",
+            "tags": [
+              "Estrategia digital",
+              "UX/UI estratégico",
+              "Customer journey",
+              "Diseño responsive"
+            ]
+          },
+          {
             "category": "sistema",
             "categoryLabel": "Sistemas & Apps",
             "tone": "orange",
-            "image": "@/assets/images/pages/servicios/sections/7/value/projects/1/image.png",
+            "image": "@/assets/images/pages/servicios/sections/7/value/projects/2/image.png",
             "imageAlt": "Sistema Operativo",
             "title": "Junaki Zen | Ecosistema de gestión comercial",
             "summary": "CRM",
@@ -484,14 +502,14 @@
             "category": "bi",
             "categoryLabel": "BI & Automatización",
             "tone": "teal",
-            "image": "@/assets/images/pages/servicios/sections/7/value/projects/2/image.png",
+            "image": "@/assets/images/pages/servicios/sections/7/value/projects/3/image.png",
             "imageAlt": "BI Ejecutivo",
             "title": "Dashboard de Proyectos y Comunicaciones",
             "summary": "Analítica y visualización de gestión",
             "modalCategory": "BI & Automatización - Sector minero",
-            "desc": "Desarrollo de una solución de analítica visual diseñada para centralizar la gestión del área, consolidar información crítica y facilitar el seguimiento de resultados en tiempo real, en un entorno donde convergen múltiples líneas de trabajo, requerimientos y prioridades operativas.",
+            "desc": "Desarrollo de una solución de analítica visual diseñada para centralizar la gestión del área de Marketing y Comunicaciones, consolidar información crítica y facilitar el seguimiento de resultados en tiempo real.",
             "solution": "Dashboard ejecutivo con visualización consolidada de proyectos, comunicaciones y requerimientos del área, incorporando filtros dinámicos, indicadores de estado, distribución por frentes de trabajo, trazabilidad de avances y reportes orientados a la toma de decisiones.",
-            "result": "Fortalecimiento de la capacidad de monitoreo y control del área, permitiendo acceso ágil a información clave, mayor visibilidad sobre el estado de los proyectos, mejor priorización de requerimientos y una gestión más oportuna frente a la complejidad operativa del negocio.",
+            "result": "Reducir un 20% en procesos manuales. Aumentar en un 50% la capacidad de monitoreo y control del área, permitiendo acceso ágil a información clave, mayor visibilidad sobre el estado de los proyectos. ",
             "tags": [
               "Power BI",
               "Automatización IA",
@@ -503,7 +521,7 @@
             "category": "ecommerce",
             "categoryLabel": "E-commerce",
             "tone": "emerald",
-            "image": "@/assets/images/pages/servicios/sections/7/value/projects/3/image.jpg",
+            "image": "@/assets/images/pages/servicios/sections/7/value/projects/4/image.jpg",
             "imageAlt": "Ecommerce",
             "title": "Tienda B2B Distribuidora",
             "summary": "Catálogo mayorista con pedidos recurrentes y Culqi/Niubiz.",
@@ -516,24 +534,6 @@
               "Culqi / Niubiz",
               "Pedidos Recurrentes",
               "Catálogo"
-            ]
-          },
-          {
-            "category": "web",
-            "categoryLabel": "web corporativa",
-            "tone": "blue",
-            "image": "@/assets/images/pages/servicios/sections/7/value/projects/4/image.png",
-            "imageAlt": "Web corporativa",
-            "title": "Junaki Zen | Bienestar integral",
-            "modalCategory": "Web corporativa - sector bienestar",
-            "desc": "Desarrollo de un ecosistema digital alineado con la estrategia de crecimiento del negocio, integrando sus propuestas de valor B2B y B2C en una experiencia que conecta el posicionamiento de marca con sus objetivos comerciales.",
-            "solution": "Arquitectura web segmentada por perfiles de cliente, diseño UX/UI con enfoque emocional, recorridos de usuario orientados a la conversión e integración estratégica del portafolio de servicios, productos y metodología propia.",
-            "result": "Consolidación de un canal digital orientado a la captación comercial, la diferenciación competitiva y el posicionamiento de marca, con una estructura que facilita la expansión de sus líneas de negocio y su escalabilidad comercial.",
-            "tags": [
-              "Estrategia digital",
-              "UX/UI estratégico",
-              "Customer journey",
-              "Diseño responsive"
             ]
           }
         ],
